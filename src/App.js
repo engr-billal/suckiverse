@@ -5,6 +5,10 @@ import Tokenomics from './components/Tokenomics'
 import Suckmap from './components/Suckmap'
 
 import BackgroundImg from './assets/BackgroundImg.png'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -22,4 +26,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
